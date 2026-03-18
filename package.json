@@ -1,0 +1,43 @@
+{
+  "name": "braiins-lean-v1",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint",
+    "ledn:analyze": "ts-node scripts/ledn-manager.ts analyze",
+    "ledn:position": "ts-node scripts/ledn-manager.ts position",
+    "ledn:monitor": "ts-node scripts/ledn-manager.ts monitor",
+    "ledn:borrow": "ts-node scripts/ledn-manager.ts borrow",
+    "ledn:deposit": "ts-node scripts/ledn-manager.ts deposit",
+    "ledn:withdraw": "ts-node scripts/ledn-manager.ts withdraw"
+  },
+  "dependencies": {
+    "@vercel/kv": "latest",
+    "axios": "latest",
+    "chalk": "^5.6.2",
+    "cli-table3": "^0.6.5",
+    "clsx": "latest",
+    "commander": "^14.0.3",
+    "date-fns": "^4.1.0",
+    "lucide-react": "latest",
+    "next": "latest",
+    "react": "latest",
+    "react-dom": "latest",
+    "react-hot-toast": "^2.6.0",
+    "tailwind-merge": "latest",
+    "zod": "latest"
+  },
+  "devDependencies": {
+    "@types/node": "latest",
+    "@types/react": "latest",
+    "@types/react-dom": "latest",
+    "dotenv": "latest",
+    "eslint": "latest",
+    "eslint-config-next": "latest",
+    "ts-node": "^10.9.2",
+    "typescript": "latest"
+  }
+}
